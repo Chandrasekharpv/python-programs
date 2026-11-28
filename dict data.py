@@ -7,4 +7,3 @@ student = {
 print("Student Name:", student["name"])
 print("Age:", student["age"])
 print("Course:", student["course"])
-ś
